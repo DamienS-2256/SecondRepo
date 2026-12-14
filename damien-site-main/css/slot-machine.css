@@ -1,0 +1,779 @@
+
+/* =========================================
+   SUPERSTAR SLOTS PROJECT PAGE
+========================================= */
+
+.project-tag {
+    display: inline-block;
+    color: var(--accent);
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.project-card {
+    border-color: rgba(220, 174, 83, .38);
+}
+
+.project-card-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 25px;
+}
+
+.project-logo-wrap {
+    padding: 15px;
+    border-radius: 15px;
+    background: radial-gradient(circle, rgba(207, 166, 78, .13), transparent 72%);
+}
+
+.project-logo {
+    display: block;
+    width: 100%;
+    border-radius: 0;
+}
+
+.project-details h2 {
+    color: #e8bd68;
+}
+
+.project-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 15px;
+    padding: 12px 18px;
+    color: #fff5d7;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 12px;
+    letter-spacing: 2px;
+    border: 1px solid rgba(220, 174, 83, .65);
+    border-radius: 9px;
+    background: linear-gradient(135deg, rgba(171, 119, 35, .3), rgba(9, 24, 32, .8));
+    transition: .3s ease;
+}
+
+.project-button:hover {
+    color: #fff;
+    border-color: #f2c86e;
+    box-shadow: 0 0 20px rgba(220, 174, 83, .3);
+    transform: translateY(-3px);
+}
+
+.project-button span {
+    font-size: 18px;
+}
+
+/* HERO */
+
+.slots-hero {
+    min-height: 490px;
+    display: grid;
+    place-items: center;
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    background:
+        radial-gradient(ellipse at center, rgba(193, 145, 57, .13), transparent 65%),
+        var(--surface);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    text-align: center;
+}
+
+.slots-hero h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(64px, 9vw, 108px);
+    font-weight: 700;
+    line-height: 1.15;
+    color: #f2c86e;
+    margin: 10px 0 5px;
+    text-shadow:
+        0 0 8px rgba(242, 200, 110, .35),
+        0 0 25px rgba(220, 174, 83, .2);
+}
+
+.slots-hero h1::after {
+    content: none;
+}
+
+.hero-subtitle {
+    color: var(--muted);
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+/* FLOATING SYMBOLS */
+
+.floating-symbols {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.slot-symbol {
+    position: absolute;
+    width: 91px;
+    height: 59px;
+
+    background-image: url("../images/slot-symbols.png");
+    background-repeat: no-repeat;
+    background-size: 182px 236px;
+
+    image-rendering: pixelated;
+    opacity: 1;
+
+    /* Dark backing makes each symbol stand out */
+    background-color: rgba(8, 15, 22, .88);
+    border: 1px solid rgba(220, 174, 83, .65);
+    border-radius: 10px;
+    box-shadow:
+        0 0 12px rgba(220, 174, 83, .22),
+        0 5px 18px rgba(0, 0, 0, .4);
+
+    animation: symbolFloat 5s ease-in-out infinite;
+}
+
+/* Four main corners */
+
+.slot-symbol.orange {
+    left: 3%;
+    top: 5%;
+    background-position: 0 0;
+}
+
+.slot-symbol.pear {
+    right: 3%;
+    top: 5%;
+    background-position: -90px 0;
+    animation-delay: -1s;
+}
+
+.slot-symbol.watermelon {
+    left: 3%;
+    bottom: 5%;
+    background-position: 0 -59px;
+    animation-delay: -2s;
+}
+
+.slot-symbol.bar {
+    right: 3%;
+    bottom: 5%;
+    background-position: -90px -59px;
+    animation-delay: -3s;
+}
+
+/* Additional symbols along the edges */
+
+.slot-symbol.bowl {
+    left: 17%;
+    top: 38%;
+    background-position: 0 -118px;
+    animation-delay: -1.5s;
+}
+
+.slot-symbol.seven {
+    right: 17%;
+    top: 38%;
+    background-position: -90px -118px;
+    animation-delay: -2.5s;
+}
+
+.slot-symbol.bell {
+    left: 17%;
+    bottom: 8%;
+    background-position: 0 -177px;
+    animation-delay: -3.5s;
+}
+
+.slot-symbol.cherries {
+    right: 17%;
+    bottom: 8%;
+    background-position: -90px -177px;
+    animation-delay: -4s;
+}
+
+@keyframes symbolFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(-4deg);
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(4deg);
+    }
+}
+
+/* FEATURES */
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 22px;
+}
+
+.feature-item {
+    padding: 18px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--surface-strong);
+    transition: .3s ease;
+}
+
+.feature-item:hover {
+    border-color: #d8aa55;
+    box-shadow: 0 0 18px rgba(216, 170, 85, .13);
+    transform: translateY(-4px);
+}
+
+.feature-item h3 {
+    color: #e8bd68;
+}
+
+.feature-item p {
+    font-size: 13px;
+}
+
+.feature-number {
+    color: var(--accent);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* SYMBOL SHEET */
+
+.symbol-sheet {
+    display: block;
+    width: min(242px, 100%);
+    margin: 25px auto;
+    border-radius: 0;
+    image-rendering: pixelated;
+    background: transparent;
+}
+
+/* SCREENSHOT PLACEHOLDER */
+
+.screenshot-placeholder {
+    min-height: 260px;
+    display: grid;
+    place-items: center;
+    border: 1px dashed var(--border);
+    border-radius: 14px;
+    background:
+        radial-gradient(circle, var(--accent-soft), transparent 70%),
+        var(--surface-strong);
+}
+
+.placeholder-content {
+    text-align: center;
+    padding: 25px;
+}
+
+.placeholder-icon {
+    display: block;
+    font-size: 38px;
+    color: var(--accent);
+}
+
+.placeholder-content h3 {
+    color: var(--muted);
+    letter-spacing: 2px;
+}
+
+/* DEVELOPMENT INFO */
+
+.development-info {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.development-info div {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    padding: 16px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface-strong);
+}
+
+.development-info span {
+    color: var(--accent);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.development-info strong {
+    color: var(--text);
+    font-size: 14px;
+}
+
+.back-to-work {
+    text-align: center;
+}
+
+/* LIGHT MODE */
+
+body.light-mode .project-button {
+    color: #17384a;
+    background: rgba(220, 174, 83, .16);
+}
+
+body.light-mode .feature-item {
+    background: var(--surface-strong);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+    .project-card-content {
+        grid-template-columns: 1fr;
+    }
+
+    .project-logo-wrap {
+        max-width: 400px;
+        margin: auto;
+    }
+
+    .slots-hero {
+        min-height: 430px;
+    }
+
+    .slots-hero h1 {
+        font-size: 66px;
+    }
+
+    .slot-symbol {
+        width: 68px;
+        height: 44px;
+        background-size: 136px 176px;
+        border-radius: 8px;
+    }
+
+    .slot-symbol.orange,
+    .slot-symbol.bowl,
+    .slot-symbol.bell,
+    .slot-symbol.watermelon {
+        background-position-x: 0;
+    }
+
+    .slot-symbol.pear,
+    .slot-symbol.seven,
+    .slot-symbol.cherries,
+    .slot-symbol.bar {
+        background-position-x: -68px;
+    }
+
+    .slot-symbol.watermelon,
+    .slot-symbol.bar {
+        background-position-y: -44px;
+    }
+
+    .slot-symbol.bowl,
+    .slot-symbol.seven {
+        background-position-y: -88px;
+    }
+
+    .slot-symbol.bell,
+    .slot-symbol.cherries {
+        background-position-y: -132px;
+    }
+
+    .slot-symbol.bowl,
+    .slot-symbol.bell {
+        left: 2%;
+    }
+
+    .slot-symbol.seven,
+    .slot-symbol.cherries {
+        right: 2%;
+    }
+
+    .feature-grid,
+    .development-info {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-subtitle {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .slot-symbol {
+        animation: none;
+    }
+}
+
+/* SYMBOL SPACING FIX */
+
+@media (max-width: 650px) {
+
+    /* Left side */
+    .slot-symbol.orange {
+        left: 2%;
+        top: 5%;
+    }
+
+    .slot-symbol.bowl {
+        left: 2%;
+        top: 31%;
+    }
+
+    .slot-symbol.bell {
+        left: 2%;
+        bottom: 33%;
+    }
+
+    .slot-symbol.watermelon {
+        left: 2%;
+        bottom: 5%;
+    }
+
+    /* Right side */
+    .slot-symbol.pear {
+        right: 2%;
+        top: 5%;
+    }
+
+    .slot-symbol.seven {
+        right: 2%;
+        top: 31%;
+    }
+
+    .slot-symbol.cherries {
+        right: 2%;
+        bottom: 33%;
+    }
+
+    .slot-symbol.bar {
+        right: 2%;
+        bottom: 5%;
+    }
+}
+.game-link {
+    color: #fff5d7;
+    text-decoration: none;
+    display: inline-block;
+    padding: 12px 20px;
+    border: 1px solid #dcae53;
+    border-radius: 9px;
+    background: linear-gradient(
+        135deg,
+        rgba(171, 119, 35, .4),
+        rgba(9, 24, 32, .9)
+    );
+    transition: .3s ease;
+}
+
+.game-link:hover {
+    color: #ffffff;
+    border-color: #f2c86e;
+    box-shadow: 0 0 20px rgba(220, 174, 83, .4);
+    transform: translateY(-3px);
+}
+
+.game-link:visited {
+    color: #fff5d7;
+}
+
+/* =========================================
+   GOLDEN ARCADE BUTTON
+========================================= */
+
+.game-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    overflow: hidden;
+    isolation: isolate;
+
+    padding: 17px 34px;
+    margin-top: 20px;
+
+    color: #fff8df !important;
+    text-decoration: none;
+    font-family: 'Aldrich', sans-serif;
+    font-size: 15px;
+    letter-spacing: 3px;
+
+    background: linear-gradient(
+        135deg,
+        #704512,
+        #d69b32,
+        #ffe39a,
+        #b8791d
+    );
+
+    background-size: 250% 250%;
+
+    border: 2px solid #ffe6a0;
+    border-radius: 12px;
+
+    box-shadow:
+        0 0 10px rgba(255, 190, 65, .65),
+        0 0 25px rgba(255, 170, 35, .35),
+        inset 0 0 12px rgba(255, 255, 255, .2);
+
+    text-shadow: 0 2px 4px rgba(50, 25, 0, .8);
+
+    transition: transform .3s ease, box-shadow .3s ease;
+    animation: goldButtonGlow 3s ease-in-out infinite;
+}
+
+/* Moving shine */
+
+.game-link::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: -50%;
+    left: -75%;
+
+    width: 45%;
+    height: 200%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, .65),
+        transparent
+    );
+
+    transform: rotate(25deg);
+    animation: buttonShine 3s ease-in-out infinite;
+}
+
+/* Sparkle dots */
+
+.game-link::after {
+    content: "✦  ·  ✧  ·  ✦";
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    color: rgba(255, 255, 220, .75);
+    font-size: 10px;
+
+    pointer-events: none;
+    animation: buttonSparkles 2s ease-in-out infinite;
+}
+
+.game-link:hover {
+    transform: translateY(-5px) scale(1.04);
+
+    box-shadow:
+        0 0 15px rgba(255, 210, 100, .9),
+        0 0 35px rgba(255, 170, 35, .7),
+        0 0 65px rgba(255, 170, 35, .3),
+        inset 0 0 15px rgba(255, 255, 255, .35);
+}
+
+.game-link:active {
+    transform: translateY(-1px) scale(.98);
+}
+
+.game-link:visited {
+    color: #fff8df;
+}
+
+@keyframes goldButtonGlow {
+    0%, 100% {
+        box-shadow:
+            0 0 10px rgba(255, 190, 65, .5),
+            0 0 22px rgba(255, 170, 35, .25);
+    }
+
+    50% {
+        box-shadow:
+            0 0 16px rgba(255, 210, 100, .85),
+            0 0 35px rgba(255, 170, 35, .5);
+    }
+}
+
+@keyframes buttonShine {
+    0%, 15% {
+        left: -75%;
+    }
+
+    65%, 100% {
+        left: 140%;
+    }
+}
+
+@keyframes buttonSparkles {
+    0%, 100% {
+        opacity: .3;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .game-link,
+    .game-link::before,
+    .game-link::after {
+        animation: none;
+    }
+}
+
+/* =========================================
+   SUPERSTAR SLOTS - GOLDEN LIGHT UPGRADE
+========================================= */
+
+/* PAGE BACKGROUND SHIMMER */
+
+body {
+    position: relative;
+}
+
+/* Independent background light sweep */
+
+body .gold-page-shimmer {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+body .gold-page-shimmer::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -100%;
+    width: 65%;
+    height: 200%;
+
+    background: linear-gradient(
+        110deg,
+        transparent 0%,
+        rgba(220, 174, 83, 0.015) 30%,
+        rgba(255, 220, 140, 0.10) 50%,
+        rgba(220, 174, 83, 0.035) 65%,
+        transparent 100%
+    );
+
+    transform: rotate(12deg);
+    animation: pageGoldSweep 9s ease-in-out infinite;
+}
+
+@keyframes pageGoldSweep {
+    0% {
+        left: -100%;
+    }
+
+    100% {
+        left: 150%;
+    }
+}
+
+/* HERO GOLDEN ATMOSPHERE */
+
+.slots-hero {
+    background:
+        radial-gradient(
+            ellipse at 50% 50%,
+            rgba(255, 202, 103, 0.20),
+            transparent 55%
+        ),
+        radial-gradient(
+            ellipse at 50% 50%,
+            rgba(193, 145, 57, 0.13),
+            transparent 75%
+        ),
+        var(--surface);
+}
+
+.slots-hero::before {
+    content: "";
+    position: absolute;
+    inset: -50%;
+    z-index: 0;
+    pointer-events: none;
+
+    background: conic-gradient(
+        from 0deg,
+        transparent,
+        rgba(245, 199, 107, 0.09),
+        transparent 35%,
+        rgba(255, 235, 180, 0.06),
+        transparent 65%
+    );
+
+    animation: heroGoldRotate 24s linear infinite;
+}
+
+@keyframes heroGoldRotate {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* FEATURE CARD SHIMMER */
+
+.feature-item {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.feature-item::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background: linear-gradient(
+        115deg,
+        transparent 35%,
+        rgba(255, 225, 155, 0.18) 50%,
+        transparent 65%
+    );
+
+    transform: translateX(-110%);
+    transition: transform 0.8s ease;
+}
+
+.feature-item:hover::before {
+    transform: translateX(110%);
+}
+
+/* GOLDEN FEATURE BORDER GLOW */
+
+.feature-item:hover {
+    border-color: rgba(255, 215, 130, 0.8);
+
+    box-shadow:
+        0 0 12px rgba(245, 199, 107, 0.20),
+        0 0 30px rgba(245, 199, 107, 0.12),
+        0 0 45px rgba(245, 199, 107, 0.06);
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .gold-page-shimmer::before,
+    .slots-hero::before {
+        animation: none;
+    }
+}

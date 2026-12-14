@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Slot Machine — Damien's Projects</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aldrich&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style1.css">
+<link rel="stylesheet" href="css/slot-machine.css">
+
+<style>
+/* GAMEPLAY SCREENSHOT */
+
+.gameplay-screenshot-frame {
+    width: 100%;
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 2px solid rgba(255, 215, 130, 0.9);
+    border-radius: 12px;
+    background: linear-gradient(
+        135deg,
+        #6e4b16,
+        #e7c46e,
+        #8c641e,
+        #f5df9b
+    );
+    box-shadow:
+        0 0 12px rgba(245, 199, 107, 0.3),
+        0 0 28px rgba(245, 199, 107, 0.15);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gameplay-screenshot-frame:hover {
+    transform: scale(1.015);
+    box-shadow:
+        0 0 18px rgba(245, 199, 107, 0.45),
+        0 0 38px rgba(245, 199, 107, 0.25);
+}
+
+.gameplay-screenshot {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+</style>
+
+</head>
+
+<body class="slots-project-page">
+
+<div class="gold-page-shimmer"></div>
+<div class="glow"></div>
+
+<header class="site-header">
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About Me</a>
+<a href="work.html">My Work</a>
+<a href="setup.html">Setup</a>
+
+<button type="button"
+class="theme-toggle"
+id="theme-toggle"
+aria-pressed="false"
+aria-label="Switch to light mode">
+☀️ Light Mode
+</button>
+</nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="slots-hero">
+
+<div class="floating-symbols" aria-hidden="true">
+<span class="slot-symbol orange"></span>
+<span class="slot-symbol pear"></span>
+<span class="slot-symbol watermelon"></span>
+<span class="slot-symbol bar"></span>
+<span class="slot-symbol bowl"></span>
+<span class="slot-symbol seven"></span>
+<span class="slot-symbol bell"></span>
+<span class="slot-symbol cherries"></span>
+</div>
+
+<div class="hero-content">
+<span class="project-tag">GAME PROJECT · 2026</span>
+
+<h1>Slot Machine</h1>
+
+<p class="hero-subtitle">
+A PIXEL-ART ARCADE GAME PROJECT
+</p>
+
+<a href="#about-game" class="project-button">
+EXPLORE PROJECT <span>↓</span>
+</a>
+</div>
+
+<a href="https://gd.games/06ylayn/slots-" target="_blank" rel="noopener noreferrer" class="game-link">
+Play The Game
+</a>
+
+</section>
+
+<!-- OVERVIEW -->
+
+<section id="about-game">
+<span class="project-tag">01 // OVERVIEW</span>
+<h2>About the Project</h2>
+
+<p>
+SuperStar Slots is a custom-built pixel-art game project
+created in GDevelop 5. The project focuses on randomized
+reels, custom-designed symbols, visual effects, and an
+arcade-inspired interface.
+</p>
+
+<p>
+I created the visual identity and game artwork, then
+worked on the animations and event logic to bring the
+experience together.
+</p>
+</section>
+
+<!-- FEATURES -->
+
+<section>
+<span class="project-tag">02 // FEATURES</span>
+<h2>Development Features</h2>
+
+<div class="feature-grid">
+
+<div class="feature-item">
+<span class="feature-number">01</span>
+<h3>Randomized Reels</h3>
+<p>Randomized symbol outcomes built using GDevelop events.</p>
+</div>
+
+<div class="feature-item">
+<span class="feature-number">02</span>
+<h3>Custom Artwork</h3>
+<p>Original pixel-art symbols and a custom game logo.</p>
+</div>
+
+<div class="feature-item">
+<span class="feature-number">03</span>
+<h3>Visual Effects</h3>
+<p>Animated symbols, glowing effects, and particle details.</p>
+</div>
+
+<div class="feature-item">
+<span class="feature-number">04</span>
+<h3>Interface Design</h3>
+<p>A custom arcade-inspired menu and game interface.</p>
+</div>
+
+</div>
+</section>
+
+<!-- ART DIRECTION -->
+
+<section>
+<span class="project-tag">03 // ART DIRECTION</span>
+<h2>Game Symbols</h2>
+
+<p>
+The game uses its own collection of pixel-art symbols,
+designed to give the interface a recognizable arcade style.
+</p>
+
+<img
+src="images/slot-symbols.png"
+alt="The eight original pixel-art game symbols"
+class="symbol-sheet">
+</section>
+
+<!-- GAMEPLAY SCREENSHOT -->
+
+<section class="gameplay-section">
+
+<span class="project-tag">04 // GAMEPLAY</span>
+<h2>Inside the Game</h2>
+
+<div class="gameplay-screenshot-frame">
+<img
+src="images/jackpot-screenshot.png"
+alt="SuperStar Slots jackpot screen showing a 4,335 coin win"
+class="gameplay-screenshot">
+</div>
+
+</section>
+
+<!-- DEVELOPMENT -->
+
+<section>
+<span class="project-tag">05 // DEVELOPMENT</span>
+<h2>Built With</h2>
+
+<div class="development-info">
+
+<div>
+<span>ENGINE</span>
+<strong>GDevelop 5</strong>
+</div>
+
+<div>
+<span>ART STYLE</span>
+<strong>Pixel Art</strong>
+</div>
+
+<div>
+<span>PROJECT TYPE</span>
+<strong>Game Development</strong>
+</div>
+
+<div>
+<span>DEVELOPER</span>
+<strong>Damien</strong>
+</div>
+
+</div>
+</section>
+
+<!-- BACK TO WORK -->
+
+<section class="back-to-work">
+<h2>More Projects</h2>
+<p>Return to the project collection.</p>
+
+<a href="work.html" class="project-button">
+← BACK TO MY WORK
+</a>
+</section>
+
+</main>
+
+<div id="particle-container"></div>
+<div class="shockwave"></div>
+<div class="screen-glow"></div>
+
+<script src="js/script1.js"></script>
+<script src="js/slot-machine.js"></script>
+
+</body>
+</html>
